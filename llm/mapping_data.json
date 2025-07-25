@@ -1,0 +1,4340 @@
+[
+    {
+        "variants": [
+            "aching head",
+            "frequent headaches",
+            "frequesnt headache",
+            "frontal headache",
+            "head hurting",
+            "head pain",
+            "headaches",
+            "localized headache",
+            "pain in head",
+            "persistent headaches"
+        ],
+        "normalized": "Headache"  
+    },
+    {
+        "variants": [
+            "feeling sick",
+            "nausea",
+            "nauseated",
+            "occasional nausea",
+            "queasy",
+            "sick feeling",
+            "sick to my stomach",
+            "urge to vomit"
+        ],
+        "normalized": "Nausea"
+    },
+    {
+        "variants": [
+            "abdominal pain",
+            "abdominal pain area pain",
+            "abdominal pain discomfort",
+            "Abdominal swelling or pain",
+            "belly pain",
+            "stomach ache",
+            "tummy pain",
+            "Gut pain"
+        ],
+        "normalized": "Abdominal pain"
+    },
+    {
+        "variants": [
+            "upper abdominal pain",
+            "upper abdominal pain area pain",
+            "upper abdominal pain discomfort"
+        ],
+        "normalized": "Upper abdominal pain"
+    },
+    {
+        "variants": [
+            "lower abdominal pain",
+            "lower abdominal pain area pain",
+            "lower abdominal pain discomfort"
+        ],
+        "normalized": "Lower abdominal pain"
+    },
+    {
+        "variants": [
+            "chest pain",
+            "chest pain area pain",
+            "chest pain discomfort",
+            "hurting chest",
+            "pain in chest",
+            "pressure chest",
+            "severe chest pain"
+        ],
+        "normalized": "Chest pain"
+    },
+    {
+        "variants": [
+            "breathlessness",
+            "can't breathe",
+            "difficulty breathing",
+            "gasping",
+            "short of breath",
+            "shortness of breath",
+            "trouble breathing",
+            "hard to breath",
+            "out of breath",
+            "tightness in chest while breathing",
+            "dyspnea"
+        ],
+        "normalized": "Shortness of breath"
+    },
+    {
+        "variants":[
+            "cough",
+            "couging",
+            "chesty cough",
+            "coughing",
+            "coughing fit",
+            "dry cough",
+            "persistent cough",
+            "persistent cough with yellow or green mucus",
+            "wet cough",
+            "chronic cough",
+            "Severe coughing fits",
+            "Cough with foul-smelling sputum",
+            "severe cough"
+        ],
+        "normalized": "Cough"
+    },
+    {
+        "variants": [
+            "extreme tiredness",
+            "fatigue",
+            "feeling tired",
+            "lack of energy",
+            "overwhelming fatigue",
+            "persistent fatigue",
+            "sluggishness",
+            "tiredness",
+            "exhaustion",
+            "constant fatigue",
+            "low energy",
+            "loss of energy",
+            "feeling drained",
+            "physical exhaustion",
+            "worn out",
+            "mental fatigue",
+            "lack of energy",
+            "fatigued body"
+        ],
+        "normalized": "Fatigue"
+    },
+    {
+        "variants":[
+            "Voice fatigue"
+        ],
+        "normalized":"Voice fatigue"
+    },
+    {
+        "variants": [
+            "feeling dizzy",
+            "dizziness",
+            "feeling unsteady",
+            "lightheadedness",
+            "spinning sensation",
+            "blacking out",
+            "instability",
+            "head spinning",
+            "loss of balance"
+        ],
+        "normalized": "Dizziness"
+    },
+    {
+        "variants": [
+            "painful urination",
+            "painful urination area pain",
+            "painful urination discomfort",
+            "painful urination or intercourse",
+            "burning sensation during urination",
+            "burning sensation",
+            "Dysuria"
+        ],
+        "normalized": "Painful urination"
+    },
+    {
+        "variants": [
+            "irritated throat",
+            "painful throat",
+            "persistent sore throat",
+            "scratchy throat",
+            "sore throat",
+            "throat pain"
+        ],
+        "normalized": "Sore throat"
+    },
+    {
+        "variants": [
+            "joint pain",
+            "joint pain area pain",
+            "joint pain discomfort",
+            "Pain exacerbated by movement"
+        ],
+        "normalized": "Joint pain"
+    },
+    {
+        "variants": [
+            "abdominal or back pain",
+            "aching back",
+            "back pain",
+            "back pain area pain",
+            "back pain discomfort",
+            "localized dorsalgia (back pain)",
+            "neck or back pain",
+            "pain in lower back",
+            "stiff back"
+        ],
+        "normalized": "Back pain"
+    },
+    {
+        "variants":[
+            "severe abdominal or back pain"
+        ],
+        "normalized": "Severe abdominal or back pain"
+    },
+    {
+        "variants": [
+            "itchy rash",
+            "rash",
+            "red rash",
+            "red spots"
+        ],
+        "normalized": "Red rash"
+    },
+    {
+        "variants": [
+            "anal pain",
+            "anal pain area pain",
+            "anal pain discomfort"
+        ],
+        "normalized": "Anal pain"
+    },
+    {
+        "variants": [
+            "pain during intercourse",
+            "pain during intercourse area pain",
+            "pain during intercourse discomfort"
+        ],
+        "normalized": "Pain during intercourse"
+    },
+    {
+        "variants": [
+            "jaw pain",
+            "jaw pain area pain",
+            "jaw pain discomfort"
+        ],
+        "normalized": "Jaw pain"
+    },
+    {
+        "variants":[
+            "Fever",
+            "feeling feverish",
+            "elevated temperature",
+            "hot body",
+            "low grade fever",
+            "low fever",
+            "mild fever",
+            "persistent fever",
+            "recurring fever",
+            "burning up",
+            "elevated temperature",
+            "high fever",
+            "high temperature",
+            "severe fever"
+        ],
+        "normalized":"Fever"
+
+    },
+    {
+        "variants": [
+            "painful bowel movements",
+            "painful bowel movements area pain",
+            "painful bowel movements discomfort",
+            "painful bowel movements or urination"
+        ],
+        "normalized": "Painful bowel movements"
+    },
+    {
+        "variants": [
+            "oral pain",
+            "oral pain area pain",
+            "oral pain discomfort"
+        ],
+        "normalized": "Oral pain"
+    },
+    {
+        "variants": [
+            "sneezing",
+            "sneeze",
+            "sneezing fits",
+            "repeated sneezing",
+            "constant sneezing",
+            "frequent sneezing",
+            "allergic sneezing",
+            "continuous sneezing",
+            "non-stop sneezing",
+            "sneezy",
+            "sneezing due to allergies",
+            "morning sneezing",
+            "sneezing with runny nose"
+        ],
+        "normalized": "Sneezing"
+    },
+    {
+        "variants": [
+            "body aches",
+            "aching body",
+            "overall body pain",
+            "muscle and joint pain",
+            "muscle and join aches",
+            "sore body",
+            "body soreness",
+            "body discomfort",
+            "body pain",
+            "full body pain",
+            "persistent body pain"
+        ],
+        "normalized": "Body Aches"
+    },
+    {
+        "variants":[
+            "cavities",
+            "tooth cavity",
+            "dental cavity",
+            "holes in teeth",
+            "decayed tooth",
+            "caries",
+            "damaged tooth",
+            "decaying tooth",
+            "brown spots in on teeth",
+            "black spots in tooth",
+            "tooth breakdown",
+            "small hole in tooth"
+        ],
+        "normalized":"Cavities"
+    },
+    {
+        "variants": [
+            "frequent nosebleeds",
+            "nosebleeds"
+        ],
+        "normalized": "Nosebleeds"
+    },
+    {
+        "variants": [
+            "increased thirst"
+        ],
+        "normalized": "Increased Thirst"
+    },
+    {
+        "variants": [
+            "frequent",
+            "frequent urination",
+            "Increased urinary frequency",
+            "Repeated urination"
+        ],
+        "normalized": "Frequent Urination"
+    },
+    {
+        "variants": [
+            "unexplained weight loss"
+        ],
+        "normalized": "Unexplained Weight Loss"
+    },
+    {
+        "variants": [
+            "weight loss"
+        ],
+        "normalized": "Weight Loss"
+    },
+    {
+        "variants": [
+            "polyuria",
+            "Excessive urination"
+        ],
+        "normalized": "Excessive urination"
+    },
+    {
+        "variants": [
+            "polydipsia",
+            "Excessive thirst"
+        ],
+        "normalized": "Excessive thirst"
+    },
+    {
+        "variants": [
+            "polyphagia"
+        ],
+        "normalized": "Polyphagia"
+    },
+    {
+        "variants": [
+            "congestion"
+        ],
+        "normalized": "Congestion"
+    },
+    {
+        "variants" :[
+            "nasal congestion",
+            "Nose congetion"
+        ],
+        "normalized":"Nasal Congestion"
+    },
+    {
+        "variants" :[
+            "chest congestion"
+        ],
+        "normalized":"Chest Congestion"
+    },
+    {
+        "variants": [
+            "unusual discharge"
+        ],
+        "normalized": "Unusual Discharge"
+    },
+    {
+        "variants": [
+            "genital sores or warts"
+        ],
+        "normalized": "Genital Sores Or Warts"
+    },
+    {
+        "variants": [
+            "irritation",
+            "itching",
+            "itching or irritation in the genital area"
+        ],
+        "normalized": "Itching Or Irritation In The Genital Area"
+    },
+    {
+        "variants": [
+            "swollen lymph nodes",
+            "swollen lymph nodes around the ear"
+        ],
+        "normalized": "Swollen Lymph Nodes"
+    },
+    {
+        "variants": [
+            "blurred vision"
+        ],
+        "normalized": "Blurred Vision"
+    },
+    {
+        "variants": [
+            "slow-healing sores"
+        ],
+        "normalized": "Slow-Healing Sores"
+    },
+    {
+        "variants": [
+            "toothache",
+            "Dental pain",
+            "Tooth pain",
+            "Aching tooth",
+            "Pain in the tooth"
+        ],
+        "normalized": "Toothache"
+    },
+    {
+        "variants": [
+            "visible holes or pits in teeth"
+        ],
+        "normalized": "Visible Holes Or Pits In Teeth"
+    },
+    {
+        "variants": [
+            "bad breath"
+        ],
+        "normalized": "Bad Breath"
+    },
+    {
+        "variants": [
+            "pimples"
+        ],
+        "normalized": "Pimples"
+    },
+    {
+        "variants": [
+            "blackheads"
+        ],
+        "normalized": "Blackheads"
+    },
+    {
+        "variants": [
+            "whiteheads"
+        ],
+        "normalized": "Whiteheads"
+    },
+    {
+        "variants": [
+            "cysts"
+        ],
+        "normalized": "Cysts"
+    },
+    {
+        "variants": [
+            "redness",
+            "redness along veins",
+            "redness in the eye",
+            "redness in the eyes",
+            "redness on face",
+            "redness or warmth",
+            "skin redness"
+        ],
+        "normalized": "Redness"
+    },
+    {
+        "variants": [
+            "eye High feverammation",
+            "eyelid inflammation",
+            "inflammation",
+            "inflammation of blood vessels"
+        ],
+        "normalized": "Inflammation"
+    },
+    {
+        "variants": [
+            "excessive body weight"
+        ],
+        "normalized": "Excessive body weight"
+    },
+    {
+        "variants": [
+            "increased risk of chronic conditions"
+        ],
+        "normalized": "Increased Risk Of Chronic Conditions"
+    },
+    {
+        "variants": [
+            "radiculopathy",
+            "radiating pain to legs"
+        ],
+        "normalized": "Radiculopathy"
+    },
+    {
+        "variants": [
+            "difficulty maintaining an upright posture"
+        ],
+        "normalized": "Difficulty Maintaining An Upright Posture"
+    },
+    {
+        "variants": [
+            "head pain",
+            "mild to moderate head pain"
+        ],
+        "normalized": "Head Pain"
+    },
+    {
+        "variants": [
+            "light sensitivity"
+        ],
+        "normalized": "Light Sensitivity"
+    },
+    {
+        "variants": [
+            "sound sensitivity",
+            "sensitivity to sound"
+        ],
+        "normalized": "Sound Sensitivity"
+    },
+    {
+        "variants": [
+            "throwing up",
+            "puking",
+            "vomited",
+            "feel like vomiting",
+            "repeated vomiting",
+            "persistent vomiting",
+            "projectile vomiting",
+            "vomiting after eating",
+            "vomiting",
+            "vomiting after coughing",
+            "vomiting blood",
+            "blood in vomiting"
+        ],
+        "normalized": "Vomiting"
+    },
+    {
+        "variants": [
+            "loss of appetite",
+            "Decreased appetite",
+            "Lack of appetite",
+            "Reduced appetite",
+            "Poor appetite",
+            "Anorexia",
+            "Loss of hunger",
+            "Appetite loss",
+            "Hypophagia",
+            "Absent appetite"
+        ],
+        "normalized": "Loss Of Appetite"
+    },
+    {
+        "variants": [
+            "bloating",
+            "Abdominal bloating",
+            "Abdominal distension",
+            "Stomach bloating",
+            "Abdominal fullness",
+            "Flatulence",
+            "Gassiness",
+            "Belly bloating",
+            "Abdominal discomfort",
+            "Feeling of fullness",
+            "Abdominal tension",
+            "Gastrointestinal bloating",
+            "Fullness after eating"
+        ],
+        "normalized": "Bloating"
+    },
+    {
+        "variants": [
+            "indigestion",
+            "Dyspepsia",
+            "Gastric discomfort",
+            "Gastric distress",
+            "Poor digestion"
+        ],
+        "normalized": "Indigestion"
+    },
+    {
+        "variants": [
+            "belching"
+        ],
+        "normalized": "Belching"
+    },
+    {
+        "variants": [
+            "discomfort",
+            "stomach discomfort or pain"
+        ],
+        "normalized": "Stomach Discomfort Or Pain"
+    },
+    {
+        "variants": [
+            "heartburn"
+        ],
+        "normalized": "Heartburn"
+    },
+    {
+        "variants": [
+            "difficulty swallowing",
+            "Dysphagia",
+            "difficulty swallowing",
+            "difficulty swallowing or opening the mouth",
+            "sometimes difficulty swallowing or breathing"
+        ],
+        "normalized": "Difficulty Swallowing"
+    },
+    {
+        "variants": [
+            "dyspnea"
+        ],
+        "normalized": "Dyspnea"
+    },
+    {
+        "variants": [
+            "cold hands and feet"
+        ],
+        "normalized": "Cold Hands And Feet"
+    },
+    {
+        "variants": [
+            "chest pressure"
+        ],
+        "normalized": "Chest Pressure"
+    },
+    {
+        "variants": [
+            "wheezing",
+            "Respiratory wheeze",
+            "Whistling breath sounds",
+            "Bronchial wheezing"
+        ],
+        "normalized": "Wheezing"
+    },
+    {
+        "variants": [
+            "syncope"
+        ],
+        "normalized": "Syncope"
+    },
+    {
+        "variants": [
+            "heart palpitations"
+        ],
+        "normalized": "Heart Palpitations"
+    },
+    {
+        "variants": [
+            "palpitations"
+        ],
+        "normalized": "Palpitations"   
+    },
+    {
+        "variants": [
+            "leg pain",
+            "leg cramps",
+            "pain in leg",
+            "cramps in leg",
+            "Leg Pain or Cramping",
+            "Claudication",
+            "Claudication in legs"
+        ],
+        "normalized": "Leg Pain"
+    },
+    {
+        "variants": [
+            "skin rash",
+            "skin rashes"
+        ],
+        "normalized": "Skin Rash"
+    },
+    {
+        "variants": [
+            "swollen glands"
+        ],
+        "normalized": "Swollen Glands"
+    },
+    {
+        "variants": [
+            "chest tightness",
+            "tightness in the chest",
+            "chest discomfort",
+            "tight feeling in the chest",
+            "tight chest",
+            "pressure in chest",
+            "constricted chest"
+        ],
+        "normalized": "Chest Tightness"
+    },
+    {
+        "variants": [
+            "finger clubbing"
+        ],
+        "normalized": "Finger Clubbing"
+    },
+    {
+        "variants": [
+            "bruising",
+            "easy bruising",
+            "easy bruising or bleeding"
+        ],
+        "normalized": "Easy Bruising"
+    },
+    {
+        "variants": [
+            "frequent infections"
+        ],
+        "normalized": "Frequent Infections"
+    },
+    {
+        "variants": [
+            "itchy",
+            "itchy skin"
+        ],
+        "normalized": "Itchy Skin"
+    },
+    {
+        "variants": [
+            "dry skin",
+            "hot dry skin"
+        ],
+        "normalized": "Dry Skin"
+    },
+    {
+        "variants": [
+            "skin cracking"
+        ],
+        "normalized": "Skin Cracking"
+    },
+    {
+        "variants": [
+            "pus drainage"
+        ],
+        "normalized": "Pus Drainage"
+    },
+    {
+        "variants": [
+            "swelling",
+            "swelling near the anus"
+        ],
+        "normalized": "Swelling Near The Anus"
+    },
+    {
+        "variants": [
+            "weak pulse"
+        ],
+        "normalized": "Weak Pulse"
+    },
+    {
+        "variants": [
+            "fainting"
+        ],
+        "normalized": "Fainting"
+    },
+    {
+        "variants": [
+            "itchy feet"
+        ],
+        "normalized": "Itchy Feet"
+    },
+    {
+        "variants": [
+            "cracked skin",
+            "red cracked skin"
+        ],
+        "normalized": "Cracked Skin"
+    },
+    {
+        "variants": [
+            "peeling between toes"
+        ],
+        "normalized": "Peeling Between Toes"
+    },
+    {
+        "variants": [
+            "chronic diarrhea",
+            "diarrhea",
+            "diarrhea (often with blood or pus)",
+            "severe diarrhea",
+            "loose stools",
+            "watery stools"
+        ],
+        "normalized": "Diarrhea"
+    },
+    {
+        "variants": [
+            "abdominal cramps",
+            "abdominal cramps after consuming dairy"
+        ],
+        "normalized": "Abdominal Cramps"
+    },
+    {
+        "variants": [
+            "bloody stool",
+            "bloody stools"
+        ],
+        "normalized": "Bloody Stool"
+    },
+    {
+        "variants": [
+            "skin ulcers",
+            "ulcer"
+        ],
+        "normalized": "Skin Ulcers"
+    },
+    {
+        "variants": [
+            "heart murmur",
+            "Abnormal heart sounds"
+        ],
+        "normalized": "Heart Murmur"
+    },
+    {
+        "variants": [
+            "anal pain",
+            "pain in anal",
+            "rectal pain"
+        ],
+        "normalized": "Rectal Pain"
+    },
+    {
+        "variants": [
+            "bright red blood in stool"
+        ],
+        "normalized": "Bright Red Blood In Stool"
+    },
+    {
+        "variants": [
+            "memory loss"
+        ],
+        "normalized": "Memory Loss"
+    },
+    {
+        "variants": [
+            "confusion"
+        ],
+        "normalized": "Confusion"
+    },
+    {
+        "variants": [
+            "difficulty speaking"
+        ],
+        "normalized": "Difficulty Speaking"
+    },
+    {
+        "variants": [
+            "mood swings"
+        ],
+        "normalized": "Mood Swings"
+    },
+    {
+        "variants": [
+            "enlarged",
+            "enlarged hands and feet"
+        ],
+        "normalized": "Enlarged Hands And Feet"
+    },
+    {
+        "variants": [
+            "facial changes"
+        ],
+        "normalized": "Facial Changes"
+    },
+    {
+        "variants": [
+            "deepened voice"
+        ],
+        "normalized": "Deepened Voice"
+    },
+    {
+        "variants": [
+            "pain in extremities",
+            "Pain in limbs"
+        ],
+        "normalized": "Pain In Limbs"
+    },
+    {
+        "variants": [
+            "depression"
+        ],
+        "normalized": "Depression"
+    },
+    {
+        "variants": [
+            "mania"
+        ],
+        "normalized": "Mania"
+    },
+    {
+        "variants": [
+            "sleep disturbances"
+        ],
+        "normalized": "Sleep Disturbances"
+    },
+    {
+        "variants": [
+            "vaginal discharge"
+        ],
+        "normalized": "Vaginal Discharge"
+    },
+    {
+        "variants": [
+            "fishy odor"
+        ],
+        "normalized": "Fishy Odor"
+    },
+    {
+        "variants": [
+            "itchy eyes"
+        ],
+        "normalized": "Itchy Eyes"
+    },
+    {
+        "variants": [
+            "crusting on eyelashes"
+        ],
+        "normalized": "Crusting On Eyelashes"
+    },
+    {
+        "variants": [
+            "tearing"
+        ],
+        "normalized": "Tearing"
+    },
+    {
+        "variants": [
+            "worn-down teeth"
+        ],
+        "normalized": "Worn-Down Teeth"
+    },
+    {
+        "variants": [
+            "tooth sensitivity",
+            "Sensitivity to hot or cold"
+        ],
+        "normalized": "Tooth Sensitivity"
+    },
+    {
+        "variants": [
+            "excess mucus production"
+        ],
+        "normalized": "Excess Mucus Production"
+    },
+    {
+        "variants": [
+            "recurrent lung infections"
+        ],
+        "normalized": "Recurrent Lung Infections"
+    },
+    {
+        "variants": [
+            "jaundice"
+        ],
+        "normalized": "Jaundice"
+    },
+    {
+        "variants": [
+            "clay-colored stools"
+        ],
+        "normalized": "Clay-Colored Stools"
+    },
+    {
+        "variants": [
+            "weak urine stream"
+        ],
+        "normalized": "Weak Urine Stream"
+    },
+    {
+        "variants": [
+            "urgency",
+            "urgency to have bowel movements",
+            "urinary urgency or frequency"
+        ],
+        "normalized": "Urgency"
+    },
+    {
+        "variants": [
+            "nocturia",
+            "Frequent urination at night"
+        ],
+        "normalized": "Nocturia"
+    },
+    {
+        "variants": [
+            "palpable mass"
+        ],
+        "normalized": "Palpable Mass"
+    },
+    {
+        "variants": [
+            "localized pain"
+        ],
+        "normalized": "Localized Pain"
+    },
+    {
+        "variants": [
+            "functional impairment"
+        ],
+        "normalized": "Functional Impairment"
+    },
+    {
+        "variants": [
+            "double vision"
+        ],
+        "normalized": "Double Vision"
+    },
+    {
+        "variants": [
+            "drooping eyelids"
+        ],
+        "normalized": "Drooping Eyelids"
+    },
+    {
+        "variants": [
+            "breast lump"
+        ],
+        "normalized": "Breast Lump"
+    },
+    {
+        "variants": [
+            "breast pain"
+        ],
+        "normalized": "Breast Pain"
+    },
+    {
+        "variants": [
+            "skin dimpling"
+        ],
+        "normalized": "Skin Dimpling"
+    },
+    {
+        "variants": [
+            "nipple discharge"
+        ],
+        "normalized": "Nipple Discharge"
+    },
+    {
+        "variants": [
+            "dry mouth"
+        ],
+        "normalized": "Dry Mouth"
+    },
+    {
+        "variants": [
+            "taste alterations"
+        ],
+        "normalized": "Taste Alterations"
+    },
+    {
+        "variants": [
+            "urinary retention"
+        ],
+        "normalized": "Urinary Retention"
+    },
+    {
+        "variants": [
+            "blistering",
+            "sometimes blistering or infection"
+        ],
+        "normalized": "Blistering"
+    },
+    {
+        "variants": [
+            "pain at the burn site"
+        ],
+        "normalized": "Pain At The Burn Site"
+    },
+    {
+        "variants": [
+            "pelvic pain"
+        ],
+        "normalized": "Pelvic Pain"
+    },
+    {
+        "variants": [
+            "penile discharge"
+        ],
+        "normalized": "Penile Discharge"
+    },
+    {
+        "variants": [
+            "testicular pain"
+        ],
+        "normalized": "Testicular Pain"
+    },
+    {
+        "variants": [
+            "bleeding",
+            "rectal bleeding"
+        ],
+        "normalized": "Rectal Bleeding"
+    },
+    {
+        "variants": [
+            "thick mucus production"
+        ],
+        "normalized": "Thick Mucus Production"
+    },
+    {
+        "variants": [
+            "frequent lung infections"
+        ],
+        "normalized": "Frequent Lung Infections"
+    },
+    {
+        "variants": [
+            "poor growth"
+        ],
+        "normalized": "Poor Growth"
+    },
+    {
+        "variants": [
+            "suprapubic pain"
+        ],
+        "normalized": "Suprapubic Pain"
+    },
+    {
+        "variants": [
+            "hematuria",
+            "hematuria",
+            "Blood in the urine",
+            "bloody urination"
+        ],
+        "normalized": "Hematuria"
+    },
+    {
+        "variants": [
+            "sputum production"
+        ],
+        "normalized": "Sputum Production"
+    },
+    {
+        "variants": [
+            "ascites"
+        ],
+        "normalized": "Ascites"
+    },
+    {
+        "variants": [
+            "pruritus"
+        ],
+        "normalized": "Pruritus"
+    },
+    {
+        "variants": [
+            "wrist pain"
+        ],
+        "normalized": "Wrist Pain"
+    },
+    {
+        "variants": [
+            "weak grip",
+            "weak grip strength"
+        ],
+        "normalized": "Weak Grip"
+    },
+    {
+        "variants": [
+            "neck pain",
+            "Neck discomfort",
+            "Stiff neck",
+            "Sore neck",
+            "Neck strain",
+            "Neck muscle pain"
+        ],
+        "normalized": "Neck Pain"
+    },
+    {
+        "variants": [
+            "steatorrhea"
+        ],
+        "normalized": "Steatorrhea"
+    },
+    {
+        "variants": [
+            "dehydration"
+        ],
+        "normalized": "Dehydration"
+    },
+    {
+        "variants": [
+            "glare sensitivity"
+        ],
+        "normalized": "Glare Sensitivity"
+    },
+    {
+        "variants": [
+            "night vision difficulty"
+        ],
+        "normalized": "Night Vision Difficulty"
+    },
+    {
+        "variants": [
+            "color vision changes"
+        ],
+        "normalized": "Color Vision Changes"
+    },
+    {
+        "variants": [
+            "bleeding between periods"
+        ],
+        "normalized": "Bleeding Between Periods"
+    },
+    {
+        "variants": [
+            "feeding difficulties"
+        ],
+        "normalized": "Feeding Difficulties"
+    },
+    {
+        "variants": [
+            "speech problems"
+        ],
+        "normalized": "Speech Problems"
+    },
+    {
+        "variants": [
+            "ear infections"
+        ],
+        "normalized": "Ear Infections"
+    },
+    {
+        "variants": [
+            "deformity",
+            "visible facial deformity"
+        ],
+        "normalized": "Visible Facial Deformity"
+    },
+    {
+        "variants": [
+            "weight gain",
+            "weight gain or loss"
+        ],
+        "normalized": "Weight Gain"
+    },
+    {
+        "variants": [
+            "obesity"
+        ],
+        "normalized": "Obesity"
+    },
+    {
+        "variants": [
+            "high blood pressure",
+            "Hypertension"
+        ],
+        "normalized": "High Blood Pressure"
+    },
+    {
+        "variants": [
+            "moon face"
+        ],
+        "normalized": "Moon Face"
+    },
+    {
+        "variants": [
+            "loose stools"
+        ],
+        "normalized": "Loose Stools"
+    },
+    {
+        "variants": [
+            "developmental delay",
+            "developmental delays",
+            "severe developmental delays"
+        ],
+        "normalized": "Developmental Delay"
+    },
+    {
+        "variants": [
+            "intellectual disability"
+        ],
+        "normalized": "Intellectual Disability"
+    },
+    {
+        "variants": [
+            "distinct facial features"
+        ],
+        "normalized": "Distinct Facial Features"
+    },
+    {
+        "variants": [
+            "constipation",
+            "Hard stools",
+            "Difficulty passing stool",
+            "Infrequent stools"
+        ],
+        "normalized": "Constipation"
+    },
+    {
+        "variants": [
+            "muscle pain",
+            "muscle aches",
+            "Muscle stiffness",
+            "stiffness in the muscle",
+            "Muscle tension",
+            "Muscle rigidity",
+            "Myalgia",
+            "Localized muscle pain"
+        ],
+        "normalized": "Muscle Pain"
+    },
+    {
+        "variants": [
+            "difficulty walking"
+        ],
+        "normalized": "Difficulty Walking"
+    },
+    {
+        "variants": [
+            "frequent falls"
+        ],
+        "normalized": "Frequent Falls"
+    },
+    {
+        "variants": [
+            "excessive thirst"
+        ],
+        "normalized": "Excessive Thirst"
+    },
+    {
+        "variants": [
+            "recurrent respiratory infections"
+        ],
+        "normalized": "Recurrent Respiratory Infections"
+    },
+    {
+        "variants": [
+            "chronic sinusitis"
+        ],
+        "normalized": "Chronic Sinusitis"
+    },
+    {
+        "variants": [
+            "numbness",
+            "numbness in the affected area (often the salivary glands)",
+            "numbness or tingling in the arms or legs",
+            "numbness or tingling in the limbs",
+            "numbness or weakness in the extremities",
+            "numbness that radiates from the lower back through the hips and down the leg",
+            "sudden numbness or weakness",
+            "tingling or numbness in the hands and feet"
+        ],
+        "normalized": "Numbness"
+    },
+    {
+        "variants": [
+            "burning pain"
+        ],
+        "normalized": "Burning Pain"
+    },
+    {
+        "variants": [
+            "scalp itching or tingling",
+            "Paresthesia",
+            "tingling"
+        ],
+        "normalized": "Tingling"
+    },
+    {
+        "variants": [
+            "floaters"
+        ],
+        "normalized": "Floaters"
+    },
+    {
+        "variants": [
+            "especially peripheral vision loss",
+            "gradual vision loss",
+            "sudden vision loss",
+            "vision loss",
+            "vision loss in one eye"
+        ],
+        "normalized": "Vision Loss"
+    },
+    {
+        "variants": [
+            "poor night vision"
+        ],
+        "normalized": "Poor Night Vision"
+    },
+    {
+        "variants": [
+            "seizures"
+        ],
+        "normalized": "Seizures"
+    },
+    {
+        "variants": [
+            "hearing loss"
+        ],
+        "normalized": "Hearing Loss"
+    },
+    {
+        "variants": [
+            "scrotal pain"
+        ],
+        "normalized": "Scrotal Pain"
+    },
+    {
+        "variants": [
+            "vaginal bleeding"
+        ],
+        "normalized": "Vaginal Bleeding"
+    },
+    {
+        "variants": [
+            "chronic pain"
+        ],
+        "normalized": "Chronic Pain"
+    },
+    {
+        "variants": [
+            "scaling",
+            "scaling skin"
+        ],
+        "normalized": "Scaling Skin"
+    },
+    {
+        "variants": [
+            "eye pain"
+        ],
+        "normalized": "Eye Pain"
+    },
+    {
+        "variants": [
+            "halos around lights"
+        ],
+        "normalized": "Halos Around Lights"
+    },
+    {
+        "variants": [
+            "hoarseness"
+        ],
+        "normalized": "Hoarseness"
+    },
+    {
+        "variants": [
+            "genital ulcers",
+            "painful genital ulcers"
+        ],
+        "normalized": "Genital Ulcers"
+    },
+    {
+        "variants": [
+            "swollen gums"
+        ],
+        "normalized": "Swollen Gums"
+    },
+    {
+        "variants": [
+            "bleeding gums",
+            "swollen and bleeding gums"
+        ],
+        "normalized": "Bleeding Gums"
+    },
+    {
+        "variants": [
+            "early satiety"
+        ],
+        "normalized": "Early Satiety"
+    },
+    {
+        "variants": [
+            "tissue necrosis"
+        ],
+        "normalized": "Tissue Necrosis"
+    },
+    {
+        "variants": [
+            "foul-smelling discharge"
+        ],
+        "normalized": "Foul-Smelling Discharge"
+    },
+    {
+        "variants": [
+            "mild to severe pain",
+            "severe",
+            "severe pain",
+            "severe pain at the site of the tear"
+        ],
+        "normalized": "Severe Pain"
+    },
+    {
+        "variants": [
+            "genital growths"
+        ],
+        "normalized": "Genital Growths"
+    },
+    {
+        "variants": [
+            "hyperthyroidism"
+        ],
+        "normalized": "Hyperthyroidism"
+    },
+    {
+        "variants": [
+            "parkinsonism (tremors, rigidity)",
+            "tremor",
+            "tremors"
+        ],
+        "normalized": "Tremors"
+    },
+    {
+        "variants": [
+            "proteinuria"
+        ],
+        "normalized": "Proteinuria"
+    },
+    {
+        "variants": [
+            "edema",
+            "lymphedema"
+        ],
+        "normalized": "Edema"
+    },
+    {
+        "variants": [
+            "urethral discharge"
+        ],
+        "normalized": "Urethral Discharge"
+    },
+    {
+        "variants": [
+            "hunger",
+            "increased hunger"
+        ],
+        "normalized": "Increased Hunger"
+    },
+    {
+        "variants": [
+            "pain radiating to arm"
+        ],
+        "normalized": "Pain Radiating To Arm"
+    },
+    {
+        "variants": [
+            "cold intolerance"
+        ],
+        "normalized": "Cold Intolerance"
+    },
+    {
+        "variants": [
+            "painful rash"
+        ],
+        "normalized": "Painful Rash"
+    },
+    {
+        "variants": [
+            "blisters",
+            "small blisters or bumps"
+        ],
+        "normalized": "Blisters"
+    },
+    {
+        "variants": [
+            "dark urine"
+        ],
+        "normalized": "Dark Urine"
+    },
+    {
+        "variants": [
+            "prolonged bleeding"
+        ],
+        "normalized": "Prolonged Bleeding"
+    },
+    {
+        "variants": [
+            "hematomas"
+        ],
+        "normalized": "Hematomas"
+    },
+    {
+        "variants": [
+            "neck mass"
+        ],
+        "normalized": "Neck Mass"
+    },
+    {
+        "variants": [
+            "oropharyngeal pain"
+        ],
+        "normalized": "Oropharyngeal Pain"
+    },
+    {
+        "variants": [
+            "unintentional weight loss"
+        ],
+        "normalized": "Unintentional Weight Loss"
+    },
+    {
+        "variants": [
+            "asymptomatic",
+            "generally asymptomatic"
+        ],
+        "normalized": "Asymptomatic"
+    },
+    {
+        "variants": [
+            "xanthomas"
+        ],
+        "normalized": "Xanthomas"
+    },
+    {
+        "variants": [
+            "arcus senilis"
+        ],
+        "normalized": "Arcus Senilis"
+    },
+    {
+        "variants": [
+            "goiter"
+        ],
+        "normalized": "Goiter"
+    },
+    {
+        "variants": [
+            "oral ulcers"
+        ],
+        "normalized": "Oral Ulcers"
+    },
+    {
+        "variants": [
+            "rash on hands and feet"
+        ],
+        "normalized": "Rash On Hands And Feet"
+    },
+    {
+        "variants": [
+            "heat intolerance"
+        ],
+        "normalized": "Heat Intolerance"
+    },
+    {
+        "variants": [
+            "anxiety",
+            "anxiety about food choices"
+        ],
+        "normalized": "Anxiety"
+    },
+    {
+        "variants": [
+            "postnasal drip",
+            "Mucus dripping backward"
+        ],
+        "normalized": "Postnasal Drip"
+    },
+    {
+        "variants": [
+            "pain around the affected joint"
+        ],
+        "normalized": "Pain Around The Affected Joint"
+    },
+    {
+        "variants": [
+            "limited range of motion"
+        ],
+        "normalized": "Limited Range Of Motion"
+    },
+    {
+        "variants": [
+            "instability of the joint"
+        ],
+        "normalized": "Instability Of The Joint"
+    },
+    {
+        "variants": [
+            "inability to move the affected joint"
+        ],
+        "normalized": "Inability To Move The Affected Joint"
+    },
+    {
+        "variants": [
+            "difficulty hearing conversations"
+        ],
+        "normalized": "Difficulty Hearing Conversations"
+    },
+    {
+        "variants": [
+            "muffled sounds"
+        ],
+        "normalized": "Muffled Sounds"
+    },
+    {
+        "variants": [
+            "tinnitus"
+        ],
+        "normalized": "Tinnitus"
+    },
+    {
+        "variants": [
+            "aura",
+            "aural fullness"
+        ],
+        "normalized": "Aural Fullness"
+    },
+    {
+        "variants": [
+            "ear pain",
+            "Otalgia",
+            "Earache",
+            "Inner ear pain",
+            "Outer ear pain",
+            "Ear discomfort",
+            "Sharp ear pain"
+        ],
+        "normalized": "Ear Pain"
+    },
+    {
+        "variants": [
+            "runny or stuffy nose"
+        ],
+        "normalized": "Runny Or Stuffy Nose"
+    },
+    {
+        "variants": [
+            "itchy or watery eyes"
+        ],
+        "normalized": "Itchy Or Watery Eyes"
+    },
+    {
+        "variants": [
+            "asthma symptoms"
+        ],
+        "normalized": "Asthma Symptoms"
+    },
+    {
+        "variants": [
+            "lymphadenopathy"
+        ],
+        "normalized": "Lymphadenopathy"
+    },
+    {
+        "variants": [
+            "oral candidiasis"
+        ],
+        "normalized": "Oral Candidiasis"
+    },
+    {
+        "variants": [
+            "night sweats",
+            "profuse night sweats"
+        ],
+        "normalized": "Night Sweats"
+    },
+    {
+        "variants": [
+            "severe weight loss"
+        ],
+        "normalized": "Severe Weight Loss"
+    },
+    {
+        "variants": [
+            "oral thrush"
+        ],
+        "normalized": "Oral Thrush"
+    },
+    {
+        "variants": [
+            "opportunistic infections"
+        ],
+        "normalized": "Opportunistic Infections"
+    },
+    {
+        "variants": [
+            "flatulence"
+        ],
+        "normalized": "Flatulence"
+    },
+    {
+        "variants": [
+            "erythematous sores"
+        ],
+        "normalized": "Erythematous Sores"
+    },
+    {
+        "variants": [
+            "skin erosions"
+        ],
+        "normalized": "Skin Erosions"
+    },
+    {
+        "variants": [
+            "pica"
+        ],
+        "normalized": "Pica"
+    },
+    {
+        "variants": [
+            "brittle nails",
+            "weak nails"
+        ],
+        "normalized": "Weak Nails"
+    },
+    {
+        "variants": [
+            "difficulty falling asleep or staying asleep",
+            "Difficulty falling asleep",
+            "staying asleep",
+            "staying awake"
+        ],
+        "normalized": "Difficulty Falling Asleep"
+    },
+    {
+        "variants": [
+            "daytime sleepiness"
+        ],
+        "normalized": "Daytime Sleepiness"
+    },
+    {
+        "variants": [
+            "irritability",
+            "irritability in children"
+        ],
+        "normalized": "Irritability"
+    },
+    {
+        "variants": [
+            "difficulty concentrating"
+        ],
+        "normalized": "Difficulty Concentrating"
+    },
+    {
+        "variants": [
+            "yellowing of the skin and eyes"
+        ],
+        "normalized": "Yellowing Of The Skin And Eyes"
+    },
+    {
+        "variants": [
+            "pale stools"
+        ],
+        "normalized": "Pale Stools"
+    },
+    {
+        "variants": [
+            "blood in urine"
+        ],
+        "normalized": "Blood In Urine"
+    },
+    {
+        "variants": [
+            "pain during urination"
+        ],
+        "normalized": "Pain During Urination"
+    },
+    {
+        "variants": [
+            "pain in lower back or side"
+        ],
+        "normalized": "Pain In Lower Back Or Side"
+    },
+    {
+        "variants": [
+            "reduced testosterone levels"
+        ],
+        "normalized": "Reduced Testosterone Levels"
+    },
+    {
+        "variants": [
+            "infertility",
+            "infertility if untreated"
+        ],
+        "normalized": "Infertility"
+    },
+    {
+        "variants": [
+            "tall stature"
+        ],
+        "normalized": "Tall Stature"
+    },
+    {
+        "variants": [
+            "learning disabilities"
+        ],
+        "normalized": "Learning Disabilities"
+    },
+    {
+        "variants": [
+            "delayed puberty"
+        ],
+        "normalized": "Delayed Puberty"
+    },
+    {
+        "variants": [
+            "swollen hands and feet"
+        ],
+        "normalized": "Swollen Hands And Feet"
+    },
+    {
+        "variants": [
+            "red eyes"
+        ],
+        "normalized": "Red Eyes"
+    },
+    {
+        "variants": [
+            "skin lesions"
+        ],
+        "normalized": "Skin Lesions"
+    },
+    {
+        "variants": [
+            "nerve damage"
+        ],
+        "normalized": "Nerve Damage"
+    },
+    {
+        "variants": [
+            "painful skin"
+        ],
+        "normalized": "Painful Skin"
+    },
+    {
+        "variants": [
+            "thinning skin"
+        ],
+        "normalized": "Thinning Skin"
+    },
+    {
+        "variants": [
+            "white patches on skin"
+        ],
+        "normalized": "White Patches On Skin"
+    },
+    {
+        "variants": [
+            "enlarged liver",
+            "Hepatomegaly",
+            "Enlarged spleen or liver"
+        ],
+        "normalized": "Enlarged Liver"
+    },
+    {
+        "variants": [
+            "elevated liver enzymes"
+        ],
+        "normalized": "Elevated Liver Enzymes"
+    },
+    {
+        "variants": [
+            "insulin resistance"
+        ],
+        "normalized": "Insulin Resistance"
+    },
+    {
+        "variants": [
+            "vertigo"
+        ],
+        "normalized": "Vertigo"
+    },
+    {
+        "variants": [
+            "rash (bull's-eye pattern)"
+        ],
+        "normalized": "Rash (Bull'S-Eye Pattern)"
+    },
+    {
+        "variants": [
+            "skin sores"
+        ],
+        "normalized": "Skin Sores"
+    },
+    {
+        "variants": [
+            "enlarged spleen or liver"
+        ],
+        "normalized": "Enlarged Spleen Or Liver"
+    },
+    {
+        "variants": [
+            "hallucinations",
+            "visual hallucinations"
+        ],
+        "normalized": "Visual Hallucinations"
+    },
+    {
+        "variants": [
+            "gas",
+            "inability to pass gas"
+        ],
+        "normalized": "Gas"
+    },
+    {
+        "variants": [
+            "circular"
+        ],
+        "normalized": "Circular"
+    },
+    {
+        "variants": [
+            "red itchy rash"
+        ],
+        "normalized": "Red Itchy Rash"
+    },
+    {
+        "variants": [
+            "hair loss",
+            "hair loss in affected area"
+        ],
+        "normalized": "Hair Loss In Affected Area"
+    },
+    {
+        "variants": [
+            "flu-like symptoms"
+        ],
+        "normalized": "Flu-Like Symptoms"
+    },
+    {
+        "variants": [
+            "bone pain or tenderness",
+            "tenderness"
+        ],
+        "normalized": "Bone Pain Or Tenderness"
+    },
+    {
+        "variants": [
+            "stunted growth"
+        ],
+        "normalized": "Stunted Growth"
+    },
+    {
+        "variants": [
+            "skeletal deformities"
+        ],
+        "normalized": "Skeletal Deformities"
+    },
+    {
+        "variants": [
+            "uncontrollable urge to move legs"
+        ],
+        "normalized": "Uncontrollable Urge To Move Legs"
+    },
+    {
+        "variants": [
+            "crawling sensation in legs"
+        ],
+        "normalized": "Crawling Sensation In Legs"
+    },
+    {
+        "variants": [
+            "difficulty sleeping"
+        ],
+        "normalized": "Difficulty Sleeping"
+    },
+    {
+        "variants": [
+            "urinary symptoms"
+        ],
+        "normalized": "Urinary Symptoms"
+    },
+    {
+        "variants": [
+            "vision problems"
+        ],
+        "normalized": "Vision Problems"
+    },
+    {
+        "variants": [
+            "heart defects"
+        ],
+        "normalized": "Heart Defects"
+    },
+    {
+        "variants": [
+            "liver or spleen enlargement"
+        ],
+        "normalized": "Liver Or Spleen Enlargement"
+    },
+    {
+        "variants": [
+            "rash at birth"
+        ],
+        "normalized": "Rash At Birth"
+    },
+    {
+        "variants": [
+            "visible blood vessels"
+        ],
+        "normalized": "Visible Blood Vessels"
+    },
+    {
+        "variants": [
+            "swollen eyes"
+        ],
+        "normalized": "Swollen Eyes"
+    },
+    {
+        "variants": [
+            "intense itching"
+        ],
+        "normalized": "Intense Itching"
+    },
+    {
+        "variants": [
+            "especially at night"
+        ],
+        "normalized": "Especially At Night"
+    },
+    {
+        "variants": [
+            "low blood pressure",
+            "Hypotension"
+        ],
+        "normalized": "Low Blood Pressure"
+    },
+    {
+        "variants": [
+            "organ failure"
+        ],
+        "normalized": "Organ Failure"
+    },
+    {
+        "variants": [
+            "white patches on tonsils"
+        ],
+        "normalized": "White Patches On Tonsils"
+    },
+    {
+        "variants": [
+            "painful episodes (sickle cell crisis)"
+        ],
+        "normalized": "Painful Episodes (Sickle Cell Crisis)"
+    },
+    {
+        "variants": [
+            "anemia"
+        ],
+        "normalized": "Anemia"
+    },
+    {
+        "variants": [
+            "new or changing moles"
+        ],
+        "normalized": "New Or Changing Moles"
+    },
+    {
+        "variants": [
+            "thickening of the skin"
+        ],
+        "normalized": "Thickening Of The Skin"
+    },
+    {
+        "variants": [
+            "raynaud's phenomenon"
+        ],
+        "normalized": "Raynaud'S Phenomenon"
+    },
+    {
+        "variants": [
+            "red scaly patches on scalp"
+        ],
+        "normalized": "Red Scaly Patches On Scalp"
+    },
+    {
+        "variants": [
+            "dryness",
+            "vaginal dryness"
+        ],
+        "normalized": "Dryness"
+    },
+    {
+        "variants": [
+            "itching in the ear canal",
+            "itchy ear",
+            "itiching in the ear"
+        ],
+        "normalized": "Itchy Ear"
+    },
+    {
+        "variants": [
+            "fluid drainage",
+            "fluid drainage from the ear"
+        ],
+        "normalized": "Fluid Drainage From The Ear"
+    },
+    {
+        "variants": [
+            "pain when tugging on the earlobe"
+        ],
+        "normalized": "Pain When Tugging On The Earlobe"
+    },
+    {
+        "variants": [
+            "sharp pain"
+        ],
+        "normalized": "Sharp Pain"
+    },
+    {
+        "variants": [
+            "uneven shoulders or hips"
+        ],
+        "normalized": "Uneven Shoulders Or Hips"
+    },
+    {
+        "variants": [
+            "visible curve in spine"
+        ],
+        "normalized": "Visible Curve In Spine"
+    },
+    {
+        "variants": [
+            "rash pustules"
+        ],
+        "normalized": "Rash Pustules"
+    },
+    {
+        "variants": [
+            "pain that worsens with standing or walking"
+        ],
+        "normalized": "Pain That Worsens With Standing Or Walking"
+    },
+    {
+        "variants": [
+            "pale skin",
+            "pallor"
+        ],
+        "normalized": "Pale Skin"
+    },
+    {
+        "variants": [
+            "bone deformities"
+        ],
+        "normalized": "Bone Deformities"
+    },
+    {
+        "variants": [
+            "blood in sputum"
+        ],
+        "normalized": "Blood In Sputum"
+    },
+    {
+        "variants": [
+            "lump or swelling in the testicles",
+            "swelling in the testicles",
+            "lump in the testicles",
+            "enlarged testicles",
+            "painful testicle swelling",
+            "testicle lump",
+            "testicular inflammation",
+            "swollen testicle",
+            "testicular enlargement",
+            "one testicle swollen",
+            "swelling in scrotum",
+            "scrotal swelling"
+        ],
+        "normalized": "Testicular Swelling"
+    },
+    {
+        "variants": [
+            "pain or discomfort"
+        ],
+        "normalized": "Pain Or Discomfort"
+    },
+    {
+        "variants": [
+            "changes in testicular size or shape"
+        ],
+        "normalized": "Changes In Testicular Size Or Shape"
+    },
+    {
+        "variants": [
+            "lump in neck"
+        ],
+        "normalized": "Lump In Neck"
+    },
+    {
+        "variants": [
+            "lockjaw"
+        ],
+        "normalized": "Lockjaw"
+    },
+    {
+        "variants": [
+            "painful muscle spasms",
+            "muscle spasms",
+            "Painful muscle contraction",
+            "muscle contraction"
+        ],
+        "normalized": "Muscle Spasms"
+    },
+    {
+        "variants": [
+            "warmth",
+            "warmth at the site"
+        ],
+        "normalized": "Warmth At The Site"
+    },
+    {
+        "variants": [
+            "facial pain",
+            "sudden facial pain"
+        ],
+        "normalized": "Sudden Facial Pain"
+    },
+    {
+        "variants": [
+            "electric shock-like pain"
+        ],
+        "normalized": "Electric Shock-Like Pain"
+    },
+    {
+        "variants": [
+            "pain triggered by touch or movement"
+        ],
+        "normalized": "Pain Triggered By Touch Or Movement"
+    },
+    {
+        "variants": [
+            "cyanosis"
+        ],
+        "normalized": "Cyanosis"
+    },
+    {
+        "variants": [
+            "difficulty breathing"
+        ],
+        "normalized": "Difficulty Breathing"
+    },
+    {
+        "variants": [
+            "poor feeding"
+        ],
+        "normalized": "Poor Feeding"
+    },
+    {
+        "variants": [
+            "pain in the affected tendon"
+        ],
+        "normalized": "Pain In The Affected Tendon"
+    },
+    {
+        "variants": [
+            "tenderness to touch"
+        ],
+        "normalized": "Tenderness To Touch"
+    },
+    {
+        "variants": [
+            "limited movement"
+        ],
+        "normalized": "Limited Movement"
+    },
+    {
+        "variants": [
+            "heat at the site of clot"
+        ],
+        "normalized": "Heat At The Site Of Clot"
+    },
+    {
+        "variants": [
+            "visible segments of the tapeworm in stool"
+        ],
+        "normalized": "Visible Segments Of The Tapeworm In Stool"
+    },
+    {
+        "variants": [
+            "pain or tenderness on the outer side of the elbow",
+            "pain in the elbow",
+            "Pain on the elbow"
+        ],
+        "normalized": "Pain On The Elbow"
+    },
+    {
+        "variants": [
+            "difficulty with forearm movements"
+        ],
+        "normalized": "Difficulty With Forearm Movements"
+    },
+    {
+        "variants": [
+            "a lump or nodule in the neck"
+        ],
+        "normalized": "A Lump Or Nodule In The Neck"
+    },
+    {
+        "variants": [
+            "pain in the neck or throat"
+        ],
+        "normalized": "Pain In The Neck Or Throat"
+    },
+    {
+        "variants": [
+            "peeling skin between toes"
+        ],
+        "normalized": "Peeling Skin Between Toes"
+    },
+    {
+        "variants": [
+            "short stature"
+        ],
+        "normalized": "Short Stature"
+    },
+    {
+        "variants": [
+            "gonadal dysgenesis"
+        ],
+        "normalized": "Gonadal Dysgenesis"
+    },
+    {
+        "variants": [
+            "webbed neck"
+        ],
+        "normalized": "Webbed Neck"
+    },
+    {
+        "variants": [
+            "cloudy urine"
+        ],
+        "normalized": "Cloudy Urine"
+    },
+    {
+        "variants": [
+            "urinary incontinence"
+        ],
+        "normalized": "Urinary Incontinence"
+    },
+    {
+        "variants": [
+            "leakage of urine from vagina"
+        ],
+        "normalized": "Leakage Of Urine From Vagina"
+    },
+    {
+        "variants": [
+            "frequent or urgent need to urinate"
+        ],
+        "normalized": "Frequent Or Urgent Need To Urinate"
+    },
+    {
+        "variants": [
+            "leaking urine"
+        ],
+        "normalized": "Leaking Urine"
+    },
+    {
+        "variants": [
+            "one or both testes not descending into scrotum"
+        ],
+        "normalized": "One Or Both Testes Not Descending Into Scrotum"
+    },
+    {
+        "variants": [
+            "swelling or bulging in abdomen",
+            "swelling in abodomen",
+            "abdominal swelling",
+            "bulging in abdomen",
+            "bloated stomach",
+            "enlarged abdomen",
+            "distended abdomen",
+            "bloating in stomach",
+            "painful abdominal swelling",
+            "inflated abdomen",
+            "tight abdomen swelling",
+            "visible bulge in belly",
+            "swollen belly",
+            "stomach area swelling"
+        ],
+        "normalized": "Abdominal Swelling"
+    },
+    {
+        "variants": [
+            "swollen veins"
+        ],
+        "normalized": "Swollen Veins"
+    },
+    {
+        "variants": [
+            "often in the legs"
+        ],
+        "normalized": "Often In The Legs"
+    },
+    {
+        "variants": [
+            "white discharge"
+        ],
+        "normalized": "White Discharge"
+    },
+    {
+        "variants": [
+            "conjunctivitis"
+        ],
+        "normalized": "Conjunctivitis"
+    },
+    {
+        "variants": [
+            "facial pain or pressure"
+        ],
+        "normalized": "Facial Pain Or Pressure"
+    },
+    {
+        "variants": [
+            "thick nasal discharge"
+        ],
+        "normalized": "Thick Nasal Discharge"
+    },
+    {
+        "variants": [
+            "post-nasal drip"
+        ],
+        "normalized": "Post-Nasal Drip"
+    },
+    {
+        "variants": [
+            "high-pitched whoop sound"
+        ],
+        "normalized": "High-Pitched Whoop Sound"
+    },
+    {
+        "variants": [
+            "infrequent bowel movements"
+        ],
+        "normalized": "Infrequent Bowel Movements"
+    },
+    {
+        "variants": [
+            "difficulty passing stools"
+        ],
+        "normalized": "Difficulty Passing Stools"
+    },
+    {
+        "variants": [
+            "abdominal discomfort"
+        ],
+        "normalized": "Abdominal Discomfort"
+    },
+    {
+        "variants": [
+            "itchy red inflamed skin",
+            "red inflamed skin"
+        ],
+        "normalized": "Itchy Red Inflamed Skin"
+    },
+    {
+        "variants": [
+            "raised",
+            "raised red itchy welts"
+        ],
+        "normalized": "Raised Red Itchy Welts"
+    },
+    {
+        "variants": [
+            "rash that changes size and shape"
+        ],
+        "normalized": "Rash That Changes Size And Shape"
+    },
+    {
+        "variants": [
+            "sunburn-like rash"
+        ],
+        "normalized": "Sunburn-Like Rash"
+    },
+    {
+        "variants": [
+            "stomach cramps"
+        ],
+        "normalized": "Stomach Cramps"
+    },
+    {
+        "variants": [
+            "swollen salivary glands (usually parotid)"
+        ],
+        "normalized": "Swollen Salivary Glands (Usually Parotid)"
+    },
+    {
+        "variants": [
+            "tightness or pressure sensation on both sides of head"
+        ],
+        "normalized": "Tightness Or Pressure Sensation On Both Sides Of Head"
+    },
+    {
+        "variants": [
+            "restlessness"
+        ],
+        "normalized": "Restlessness"
+    },
+    {
+        "variants": [
+            "rapid heart rate",
+            "Tachycardia",
+            "Rapid Heartbeat"
+        ],
+        "normalized": "Rapid Heart Rate"
+    },
+    {
+        "variants": [
+            "sweating"
+        ],
+        "normalized": "Sweating"
+    },
+    {
+        "variants": [
+            "persistent feelings of sadness",
+            "Chronic low mood",
+            "Sadness"
+        ],
+        "normalized": "Persistent Feelings Of Sadness"
+    },
+    {
+        "variants": [
+            "emptiness"
+        ],
+        "normalized": "Emptiness"
+    },
+    {
+        "variants": [
+            "hopelessness"
+        ],
+        "normalized": "Hopelessness"
+    },
+    {
+        "variants": [
+            "frequent crying"
+        ],
+        "normalized": "Frequent Crying"
+    },
+    {
+        "variants": [
+            "loss of interest or pleasure in activities"
+        ],
+        "normalized": "Loss Of Interest Or Pleasure In Activities"
+    },
+    {
+        "variants": [
+            "difficulty bonding with the baby"
+        ],
+        "normalized": "Difficulty Bonding With The Baby"
+    },
+    {
+        "variants": [
+            "changes in appetite or sleep patterns"
+        ],
+        "normalized": "Changes In Appetite Or Sleep Patterns"
+    },
+    {
+        "variants": [
+            "feelings of guilt or worthlessness"
+        ],
+        "normalized": "Feelings Of Guilt Or Worthlessness"
+    },
+    {
+        "variants": [
+            "trouble concentrating or making decisions"
+        ],
+        "normalized": "Trouble Concentrating Or Making Decisions"
+    },
+    {
+        "variants": [
+            "thoughts of self-harm or harming the baby"
+        ],
+        "normalized": "Thoughts Of Self-Harm Or Harming The Baby"
+    },
+    {
+        "variants": [
+            "discharge from eyes"
+        ],
+        "normalized": "Discharge From Eyes"
+    },
+    {
+        "variants": [
+            "blurred or distorted central vision"
+        ],
+        "normalized": "Blurred Or Distorted Central Vision"
+    },
+    {
+        "variants": [
+            "blind spots"
+        ],
+        "normalized": "Blind Spots"
+    },
+    {
+        "variants": [
+            "flashes of light"
+        ],
+        "normalized": "Flashes Of Light"
+    },
+    {
+        "variants": [
+            "curtain-like shadow over vision"
+        ],
+        "normalized": "Curtain-Like Shadow Over Vision"
+    },
+    {
+        "variants": [
+            "balance problems"
+        ],
+        "normalized": "Balance Problems"
+    },
+    {
+        "variants": [
+            "sore tongue"
+        ],
+        "normalized": "Sore Tongue"
+    },
+    {
+        "variants": [
+            "shivering"
+        ],
+        "normalized": "Shivering"
+    },
+    {
+        "variants": [
+            "slurred speech"
+        ],
+        "normalized": "Slurred Speech"
+    },
+    {
+        "variants": [
+            "slow breathing"
+        ],
+        "normalized": "Slow Breathing"
+    },
+    {
+        "variants": [
+            "loss of coordination"
+        ],
+        "normalized": "Loss Of Coordination"
+    },
+    {
+        "variants": [
+            "high body temperature (above 104\u00b0f)"
+        ],
+        "normalized": "High Body Temperature (Above 104\u00b0F)"
+    },
+    {
+        "variants": [
+            "rapid pulse"
+        ],
+        "normalized": "Rapid Pulse"
+    },
+    {
+        "variants": [
+            "loss of consciousness"
+        ],
+        "normalized": "Loss Of Consciousness"
+    },
+    {
+        "variants": [
+            "impaired memory or concentration"
+        ],
+        "normalized": "Impaired Memory Or Concentration"
+    },
+    {
+        "variants": [
+            "unrefreshing sleep"
+        ],
+        "normalized": "Unrefreshing Sleep"
+    },
+    {
+        "variants": [
+            "severe flank pain"
+        ],
+        "normalized": "Severe Flank Pain"
+    },
+    {
+        "variants": [
+            "frequent urge to urinate"
+        ],
+        "normalized": "Frequent Urge To Urinate"
+    },
+    {
+        "variants": [
+            "cloudy or strong-smelling urine"
+        ],
+        "normalized": "Cloudy Or Strong-Smelling Urine"
+    },
+    {
+        "variants": [
+            "dry or scaly skin"
+        ],
+        "normalized": "Dry Or Scaly Skin"
+    },
+    {
+        "variants": [
+            "dry patches"
+        ],
+        "normalized": "Dry Patches"
+    },
+    {
+        "variants": [
+            "bumps or welts"
+        ],
+        "normalized": "Bumps Or Welts"
+    },
+    {
+        "variants": [
+            "red itchy welts or bumps on the skin"
+        ],
+        "normalized": "Red Itchy Welts Or Bumps On The Skin"
+    },
+    {
+        "variants": [
+            "often triggered by allergens or stress"
+        ],
+        "normalized": "Often Triggered By Allergens Or Stress"
+    },
+    {
+        "variants": [
+            "sensitivity to light",
+            "sensitivity to light and sound"
+        ],
+        "normalized": "Sensitivity To Light And Sound"
+    },
+    {
+        "variants": [
+            "heavy menstrual bleeding"
+        ],
+        "normalized": "Heavy Menstrual Bleeding"
+    },
+    {
+        "variants": [
+            "changes in skin color and temperature"
+        ],
+        "normalized": "Changes In Skin Color And Temperature"
+    },
+    {
+        "variants": [
+            "hypersensitivity"
+        ],
+        "normalized": "Hypersensitivity"
+    },
+    {
+        "variants": [
+            "limited mobility"
+        ],
+        "normalized": "Limited Mobility"
+    },
+    {
+        "variants": [
+            "frequent urinary tract infections"
+        ],
+        "normalized": "Frequent Urinary Tract Infections"
+    },
+    {
+        "variants": [
+            "poor urine stream"
+        ],
+        "normalized": "Poor Urine Stream"
+    },
+    {
+        "variants": [
+            "kidney damage"
+        ],
+        "normalized": "Kidney Damage"
+    },
+    {
+        "variants": [
+            "failure to thrive in infants"
+        ],
+        "normalized": "Failure To Thrive In Infants"
+    },
+    {
+        "variants": [
+            "itching around the anus"
+        ],
+        "normalized": "Itching Around The Anus"
+    },
+    {
+        "variants": [
+            "digestive disturbances"
+        ],
+        "normalized": "Digestive Disturbances"
+    },
+    {
+        "variants": [
+            "visible worms in stool"
+        ],
+        "normalized": "Visible Worms In Stool"
+    },
+    {
+        "variants": [
+            "irregular heartbeat"
+        ],
+        "normalized": "Irregular Heartbeat"
+    },
+    {
+        "variants": [
+            "drowsiness"
+        ],
+        "normalized": "Drowsiness"
+    },
+    {
+        "variants": [
+            "shallow breathing"
+        ],
+        "normalized": "Shallow Breathing"
+    },
+    {
+        "variants": [
+            "liver damage"
+        ],
+        "normalized": "Liver Damage"
+    },
+    {
+        "variants": [
+            "ear discharge"
+        ],
+        "normalized": "Ear Discharge"
+    },
+    {
+        "variants": [
+            "fullness in the ear"
+        ],
+        "normalized": "Fullness In The Ear"
+    },
+    {
+        "variants": [
+            "loss of smell"
+        ],
+        "normalized": "Loss Of Smell"
+    },
+    {
+        "variants": [
+            "chills"
+        ],
+        "normalized": "Chills"
+    },
+    {
+        "variants": [
+            "discharge from the eye"
+        ],
+        "normalized": "Discharge From The Eye"
+    },
+    {
+        "variants": [
+            "altered consciousness"
+        ],
+        "normalized": "Altered Consciousness"
+    },
+    {
+        "variants": [
+            "neurological deficits"
+        ],
+        "normalized": "Neurological Deficits"
+    },
+    {
+        "variants": [
+            "excessive bleeding",
+            "excessive bleeding from cuts"
+        ],
+        "normalized": "Excessive Bleeding From Cuts"
+    },
+    {
+        "variants": [
+            "heavy menstrual periods"
+        ],
+        "normalized": "Heavy Menstrual Periods"
+    },
+    {
+        "variants": [
+            "inability to move the arm"
+        ],
+        "normalized": "Inability To Move The Arm"
+    },
+    {
+        "variants": [
+            "feeling of heaviness in the pelvic area"
+        ],
+        "normalized": "Feeling Of Heaviness In The Pelvic Area"
+    },
+    {
+        "variants": [
+            "vaginal bulge"
+        ],
+        "normalized": "Vaginal Bulge"
+    },
+    {
+        "variants": [
+            "liver enlargement"
+        ],
+        "normalized": "Liver Enlargement"
+    },
+    {
+        "variants": [
+            "foot pain"
+        ],
+        "normalized": "Foot Pain"
+    },
+    {
+        "variants": [
+            "inward rolling of the ankles"
+        ],
+        "normalized": "Inward Rolling Of The Ankles"
+    },
+    {
+        "variants": [
+            "sensitivity to cold"
+        ],
+        "normalized": "Sensitivity To Cold"
+    },
+    {
+        "variants": [
+            "enlarged thyroid"
+        ],
+        "normalized": "Enlarged Thyroid"
+    },
+    {
+        "variants": [
+            "thinning or bald patches"
+        ],
+        "normalized": "Thinning Or Bald Patches"
+    },
+    {
+        "variants": [
+            "cognitive decline"
+        ],
+        "normalized": "Cognitive Decline"
+    },
+    {
+        "variants": [
+            "possible loss of function in the affected area"
+        ],
+        "normalized": "Possible Loss Of Function In The Affected Area"
+    },
+    {
+        "variants": [
+            "painful swelling at the base of the spine",
+            "spinal swelling",
+            "swelling in the spinal",
+            "swelling near the tailbone",
+            "swelling in lower spine",
+            "spine area swelling",
+            "lumbar spine swelling",
+            "swollen spine",
+            "sacral swelling",
+            "backbone swelling",
+            "base of spine inflammation"
+        ],
+        "normalized": "Splinal Swelling"
+    },
+    {
+        "variants": [
+            "drainage of pus or blood"
+        ],
+        "normalized": "Drainage Of Pus Or Blood"
+    },
+    {
+        "variants": [
+            "trouble speaking"
+        ],
+        "normalized": "Trouble Speaking"
+    },
+    {
+        "variants": [
+            "small rough raised bumps on the skin"
+        ],
+        "normalized": "Small Rough Raised Bumps On The Skin"
+    },
+    {
+        "variants": [
+            "black dots (blood vessels)"
+        ],
+        "normalized": "Black Dots (Blood Vessels)"
+    },
+    {
+        "variants": [
+            "nutrient deficiencies"
+        ],
+        "normalized": "Nutrient Deficiencies"
+    },
+    {
+        "variants": [
+            "pain with eye movement"
+        ],
+        "normalized": "Pain With Eye Movement"
+    },
+    {
+        "variants": [
+            "elevated heart rate"
+        ],
+        "normalized": "Elevated Heart Rate"
+    },
+    {
+        "variants": [
+            "euphoria"
+        ],
+        "normalized": "Euphoria"
+    },
+    {
+        "variants": [
+            "agitation"
+        ],
+        "normalized": "Agitation"
+    },
+    {
+        "variants": [
+            "paranoia"
+        ],
+        "normalized": "Paranoia"
+    },
+    {
+        "variants": [
+            "choking"
+        ],
+        "normalized": "Choking"
+    },
+    {
+        "variants": [
+            "drooling"
+        ],
+        "normalized": "Drooling"
+    },
+    {
+        "variants": [
+            "discharge from the penis"
+        ],
+        "normalized": "Discharge From The Penis"
+    },
+    {
+        "variants": [
+            "painless",
+            "painless lump",
+            "painless lump on the eyelid"
+        ],
+        "normalized": "Painless Lump On The Eyelid"
+    },
+    {
+        "variants": [
+            "tenderness if infected"
+        ],
+        "normalized": "Tenderness If Infected"
+    },
+    {
+        "variants": [
+            "irregular periods"
+        ],
+        "normalized": "Irregular Periods"
+    },
+    {
+        "variants": [
+            "excessive hair growth"
+        ],
+        "normalized": "Excessive Hair Growth"
+    },
+    {
+        "variants": [
+            "acne"
+        ],
+        "normalized": "Acne"
+    },
+    {
+        "variants": [
+            "uncoordinated movements"
+        ],
+        "normalized": "Uncoordinated Movements"
+    },
+    {
+        "variants": [
+            "low self-esteem"
+        ],
+        "normalized": "Low Self-Esteem"
+    },
+    {
+        "variants": [
+            "poor concentration"
+        ],
+        "normalized": "Poor Concentration"
+    },
+    {
+        "variants": [
+            "pain in the eye"
+        ],
+        "normalized": "Pain In The Eye"
+    },
+    {
+        "variants": [
+            "mild cramping during ovulation"
+        ],
+        "normalized": "Mild Cramping During Ovulation"
+    },
+    {
+        "variants": [
+            "low birth weight"
+        ],
+        "normalized": "Low Birth Weight"
+    },
+    {
+        "variants": [
+            "cleft lip"
+        ],
+        "normalized": "Cleft Lip"
+    },
+    {
+        "variants": [
+            "sudden, intense urge to urinate"
+        ],
+        "normalized": "Sudden, Intense Urge To Urinate"
+    },
+    {
+        "variants": [
+            "inability to control urination"
+        ],
+        "normalized": "Inability To Control Urination"
+    },
+    {
+        "variants": [
+            "round face"
+        ],
+        "normalized": "Round Face"
+    },
+    {
+        "variants": [
+            "calcium imbalance"
+        ],
+        "normalized": "Calcium Imbalance"
+    },
+    {
+        "variants": [
+            "reddish skin tone"
+        ],
+        "normalized": "Reddish Skin Tone"
+    },
+    {
+        "variants": [
+            "petechial rash",
+            "Petechiae"
+        ],
+        "normalized": "Petechial Rash"
+    },
+    {
+        "variants": [
+            "severe throat pain"
+        ],
+        "normalized": "Severe Throat Pain"
+    },
+    {
+        "variants": [
+            "high blood sugar"
+        ],
+        "normalized": "High Blood Sugar"
+    },
+    {
+        "variants": [
+            "rapid breathing"
+        ],
+        "normalized": "Rapid Breathing"
+    },
+    {
+        "variants": [
+            "fruity-smelling breath"
+        ],
+        "normalized": "Fruity-Smelling Breath"
+    },
+    {
+        "variants": [
+            "inability to move the neck"
+        ],
+        "normalized": "Inability To Move The Neck"
+    },
+    {
+        "variants": [
+            "decreased urine output"
+        ],
+        "normalized": "Decreased Urine Output"
+    },
+    {
+        "variants": [
+            "pain in the knee"
+        ],
+        "normalized": "Pain In The Knee"
+    },
+    {
+        "variants": [
+            "difficulty bending the knee"
+        ],
+        "normalized": "Difficulty Bending The Knee"
+    },
+    {
+        "variants": [
+            "atherosclerosis"
+        ],
+        "normalized": "Atherosclerosis"
+    },
+    {
+        "variants": [
+            "heart attack if untreated"
+        ],
+        "normalized": "Heart Attack If Untreated"
+    },
+    {
+        "variants": [
+            "cravings"
+        ],
+        "normalized": "Cravings"
+    },
+    {
+        "variants": [
+            "sleep problems"
+        ],
+        "normalized": "Sleep Problems"
+    },
+    {
+        "variants": [
+            "runny nose",
+            "nose dripping",
+            "watery nose",
+            "persistent runny nose",
+            "wet nose",
+            "stuffy nose",
+            "rhinorrhea"
+        ],
+        "normalized": "Runny Nose"
+    },
+    {
+        "variants": [
+            "sinus pain"
+        ],
+        "normalized": "Sinus Pain"
+    },
+    {
+        "variants": [
+            "pain and tenderness on the outer elbow"
+        ],
+        "normalized": "Pain And Tenderness On The Outer Elbow"
+    },
+    {
+        "variants": [
+            "difficulty gripping"
+        ],
+        "normalized": "Difficulty Gripping"
+    },
+    {
+        "variants": [
+            "dribbling"
+        ],
+        "normalized": "Dribbling"
+    },
+    {
+        "variants": [
+            "inability to empty the bladder completely"
+        ],
+        "normalized": "Inability To Empty The Bladder Completely"
+    },
+    {
+        "variants": [
+            "gradual loss of peripheral vision"
+        ],
+        "normalized": "Gradual Loss Of Peripheral Vision"
+    },
+    {
+        "variants": [
+            "sometimes a small bump at the site of infection"
+        ],
+        "normalized": "Sometimes A Small Bump At The Site Of Infection"
+    },
+    {
+        "variants": [
+            "difficulty with communication"
+        ],
+        "normalized": "Difficulty With Communication"
+    },
+    {
+        "variants": [
+            "social interaction"
+        ],
+        "normalized": "Social Interaction"
+    },
+    {
+        "variants": [
+            "repetitive behaviors"
+        ],
+        "normalized": "Repetitive Behaviors"
+    },
+    {
+        "variants": [
+            "limited interests"
+        ],
+        "normalized": "Limited Interests"
+    },
+    {
+        "variants": [
+            "decreased libido"
+        ],
+        "normalized": "Decreased Libido"
+    },
+    {
+        "variants": [
+            "yellowish bump on the white part of the eye",
+            "yellow bump on the eye",
+            "yellow bump in the eye",
+            "yellow spot in the eye",
+            "yellow part in the eye",
+            "yellow eye"
+        ],
+        "normalized": "Yellow Bump On The Eye"
+    },
+    {
+        "variants":[
+            "Obssesions"
+        ],
+        "normalized":"Obsessions"
+    },
+    {
+        "variants":[
+            "Repetitive behaviors",
+            "Cannot stop doing something"
+        ],
+        "normalized":"Repetitive behaviors"
+    },
+    {
+        "variants":[
+            "Excessive checking"
+        ],
+        "normalized":"Excessive checking"
+    },
+    {
+        "variants": [
+            "persistent pain"
+        ],
+        "normalized": "Persistent Pain"
+    },
+    {
+        "variants": [
+            "difficulty moving the knee joint"
+        ],
+        "normalized": "Difficulty Moving The Knee Joint"
+    },
+    {
+        "variants": [
+            "painless lump in the vaginal area"
+        ],
+        "normalized": "Painless Lump In The Vaginal Area"
+    },
+    {
+        "variants": [
+            "discomfort during sexual activity"
+        ],
+        "normalized": "Discomfort During Sexual Activity"
+    },
+    {
+        "variants": [
+            "balance issues"
+        ],
+        "normalized": "Balance Issues"
+    },
+    {
+        "variants": [
+            "night blindness"
+        ],
+        "normalized": "Night Blindness"
+    },
+    {
+        "variants": [
+            "immune system weakness"
+        ],
+        "normalized": "Immune System Weakness"
+    },
+    {
+        "variants": [
+            "dry eyes"
+        ],
+        "normalized": "Dry Eyes"
+    },
+    {
+        "variants": [
+            "cloudy or blood-tinged urine"
+        ],
+        "normalized": "Cloudy Or Blood-Tinged Urine"
+    },
+    {
+        "variants": [
+            "psychiatric symptoms"
+        ],
+        "normalized": "Psychiatric Symptoms"
+    },
+    {
+        "variants": [
+            "pain or tenderness in the jaw"
+        ],
+        "normalized": "Pain Or Tenderness In The Jaw"
+    },
+    {
+        "variants": [
+            "clicking or popping sounds",
+            "clicking or popping sounds when moving the jaw"
+        ],
+        "normalized": "Clicking Or Popping Sounds When Moving The Jaw"
+    },
+    {
+        "variants": [
+            "kidney stones",
+            "Nephrolithiasis"
+        ],
+        "normalized": "Kidney Stones"
+    },
+    {
+        "variants": [
+            "throat clearing"
+        ],
+        "normalized": "Throat Clearing"
+    },
+    {
+        "variants": [
+            "sensation of something in the throat"
+        ],
+        "normalized": "Sensation Of Something In The Throat"
+    },
+    {
+        "variants": [
+            "absent testicle(s) in the scrotum"
+        ],
+        "normalized": "Absent Testicle(S) In The Scrotum"
+    },
+    {
+        "variants": [
+            "painful intercourse"
+        ],
+        "normalized": "Painful Intercourse"
+    },
+    {
+        "variants": [
+            "pain in the affected area"
+        ],
+        "normalized": "Pain In The Affected Area"
+    },
+    {
+        "variants": [
+            "eye strain"
+        ],
+        "normalized": "Eye Strain"
+    },
+    {
+        "variants": [
+            "difficulty focusing"
+        ],
+        "normalized": "Difficulty Focusing"
+    },
+    {
+        "variants": [
+            "misaligned eyes"
+        ],
+        "normalized": "Misaligned Eyes"
+    },
+    {
+        "variants": [
+            "weight loss in infants"
+        ],
+        "normalized": "Weight Loss In Infants"
+    },
+    {
+        "variants": [
+            "visible peristalsis"
+        ],
+        "normalized": "Visible Peristalsis"
+    },
+    {
+        "variants": [
+            "difficulty chewing"
+        ],
+        "normalized": "Difficulty Chewing"
+    },
+    {
+        "variants": [
+            "swelling in the affected area"
+        ],
+        "normalized": "Swelling In The Affected Area"
+    },
+    {
+        "variants": [
+            "often in the salivary glands"
+        ],
+        "normalized": "Often In The Salivary Glands"
+    },
+    {
+        "variants": [
+            "often in the parotid gland"
+        ],
+        "normalized": "Often In The Parotid Gland"
+    },
+    {
+        "variants": [
+            "pain or swelling in the salivary glands"
+        ],
+        "normalized": "Pain Or Swelling In The Salivary Glands"
+    },
+    {
+        "variants": [
+            "fluid-filled cyst on the lips, mouth or gums"
+        ],
+        "normalized": "Fluid-Filled Cyst On The Lips, Mouth Or Gums"
+    },
+    {
+        "variants": [
+            "sometimes causing discomfort when eating"
+        ],
+        "normalized": "Sometimes Causing Discomfort When Eating"
+    },
+    {
+        "variants": [
+            "pain or swelling in the mouth especially near the salivary glands"
+        ],
+        "normalized": "Pain Or Swelling In The Mouth Especially Near The Salivary Glands"
+    },
+    {
+        "variants": [
+            "distorted body image"
+        ],
+        "normalized": "Distorted Body Image"
+    },
+    {
+        "variants": [
+            "stress",
+            "tension stress",
+            "prerssure",
+            "strain"
+        ],
+        "normalized": "Stress"
+    },
+    {
+        "variants": [
+            "Pressure in the head",
+            "tightness in the head",
+            "head tightness"
+        ],
+        "normalized": "Head tightness"
+    },
+    {
+        "variants": [
+            "extreme fear of gaining weight"
+        ],
+        "normalized": "Extreme Fear Of Gaining Weight"
+    },
+    {
+        "variants": [
+            "restricted food intake"
+        ],
+        "normalized": "Restricted Food Intake"
+    },
+    {
+        "variants": [
+            "obsession with eating healthy"
+        ],
+        "normalized": "Obsession With Eating Healthy"
+    },
+    {
+        "variants": [
+            "social isolation due to food preferences"
+        ],
+        "normalized": "Social Isolation Due To Food Preferences"
+    },
+    {
+        "variants": [
+            "recurrent intrusive thoughts"
+        ],
+        "normalized": "Recurrent Intrusive Thoughts"
+    },
+    {
+        "variants": [
+            "compulsive behaviors or rituals"
+        ],
+        "normalized": "Compulsive Behaviors Or Rituals"
+    },
+    {
+        "variants": [
+            "distress or frustration when unable to perform rituals"
+        ],
+        "normalized": "Distress Or Frustration When Unable To Perform Rituals"
+    },
+    {
+        "variants": [
+            "time-consuming behaviors"
+        ],
+        "normalized": "Time-Consuming Behaviors"
+    },
+    {
+        "variants": [
+            "shoulder pain"
+        ],
+        "normalized": "Shoulder Pain"
+    },
+    {
+    "variants": [
+      "abdominal cramps after consuming dairy"
+    ],
+    "normalized": "Abdominal Cramps After Consuming Dairy"
+  },
+  {
+    "variants": [
+      "anxiety about food choices"
+    ],
+    "normalized": "Anxiety About Food Choices"
+  },
+  {
+    "variants": [
+      "bleeding"
+    ],
+    "normalized": "Bleeding"
+  },
+  {
+    "variants": [
+      "bloody stools"
+    ],
+    "normalized": "Bloody Stools"
+  },
+  {
+    "variants": [
+      "bruising"
+    ],
+    "normalized": "Bruising"
+  },
+  {
+    "variants": [
+      "burning sensation"
+    ],
+    "normalized": "Burning Sensation"
+  },
+  {
+    "variants": [
+      "chronic diarrhea"
+    ],
+    "normalized": "Chronic Diarrhea"
+  },
+  {
+    "variants": [
+      "clicking or popping sounds"
+    ],
+    "normalized": "Clicking Or Popping Sounds"
+  },
+  {
+    "variants": [
+      "deformity"
+    ],
+    "normalized": "Deformity"
+  },
+  {
+    "variants": [
+      "developmental delays"
+    ],
+    "normalized": "Developmental Delays"
+  },
+  {
+    "variants": [
+      "diarrhea (often with blood or pus)"
+    ],
+    "normalized": "Diarrhea"
+  },
+  {
+    "variants": [
+      "difficulty swallowing or opening the mouth"
+    ],
+    "normalized": "Difficulty Swallowing Or Opening The Mouth"
+  },
+  {
+    "variants": [
+      "discomfort"
+    ],
+    "normalized": "Discomfort"
+  },
+  {
+    "variants": [
+      "easy bruising or bleeding"
+    ],
+    "normalized": "Easy Bruising Or Bleeding"
+  },
+  {
+    "variants": [
+      "Twisted veins"
+    ],
+    "normalized": "Twisted veins"
+  },
+  {
+    "variants": [
+      "especially peripheral vision loss"
+    ],
+    "normalized": "Especially Peripheral Vision Loss"
+  },
+  {
+    "variants": [
+      "excessive bleeding"
+    ],
+    "normalized": "Excessive Bleeding"
+  },
+  {
+    "variants": [
+      "excessive sweating",
+      "Diaphoresis"
+    ],
+    "normalized": "Excessive Sweating"
+  },
+  {
+    "variants": [
+      "eye inflammation"
+    ],
+    "normalized": "Eye Inflammation"
+  },
+  {
+    "variants": [
+      "eyelid inflammation"
+    ],
+    "normalized": "Eyelid Inflammation"
+  },
+  {
+    "variants": [
+      "facial pain"
+    ],
+    "normalized": "Facial Pain"
+  },
+  {
+    "variants": [
+      "fluid drainage"
+    ],
+    "normalized": "Fluid Drainage"
+  },
+  {
+    "variants": [
+      "frequent"
+    ],
+    "normalized": "Frequent"
+  },
+  {
+    "variants": [
+      "frequent nosebleeds"
+    ],
+    "normalized": "Frequent Nosebleeds"
+  },
+  {
+    "variants": [
+      "generally asymptomatic"
+    ],
+    "normalized": "Generally Asymptomatic"
+  },
+  {
+    "variants": [
+      "gradual vision loss"
+    ],
+    "normalized": "Gradual Vision Loss"
+  },
+  {
+    "variants": [
+      "hair loss"
+    ],
+    "normalized": "Hair Loss"
+  },
+  {
+    "variants": [
+      "hallucinations"
+    ],
+    "normalized": "Hallucinations"
+  },
+  {
+    "variants": [
+      "hot dry skin"
+    ],
+    "normalized": "Hot Dry Skin"
+  },
+  {
+    "variants": [
+      "hunger"
+    ],
+    "normalized": "Hunger"
+  },
+  {
+    "variants": [
+      "inability to pass gas"
+    ],
+    "normalized": "Inability To Pass Gas"
+  },
+  {
+    "variants": [
+      "infertility if untreated"
+    ],
+    "normalized": "Infertility If Untreated"
+  },
+  {
+    "variants": [
+      "inflammation of blood vessels"
+    ],
+    "normalized": "Inflammation Of Blood Vessels"
+  },
+  {
+    "variants": [
+      "irritability in children"
+    ],
+    "normalized": "Irritability In Children"
+  },
+  {
+    "variants": [
+      "irritation"
+    ],
+    "normalized": "Irritation"
+  },
+  {
+    "variants": [
+      "itching"
+    ],
+    "normalized": "Itching"
+  },
+  {
+    "variants": [
+      "itchy"
+    ],
+    "normalized": "Itchy"
+  },
+  {
+    "variants": [
+      "localized dorsalgia (back pain)"
+    ],
+    "normalized": "Localized Dorsalgia"
+  },
+  {
+    "variants": [
+      "lymphedema"
+    ],
+    "normalized": "Lymphedema"
+  },
+  {
+    "variants": [
+      "muscle fatigue",
+      "muscle weakness",
+      "weakness in the muscle",
+      "muscle wasting",
+      "tired muscles",
+      "muscle tiredness",
+      "exhausted muscles",
+      "muscle burnout",
+      "body fatigue",
+      "weakness in the body"
+    ],
+    "normalized": "Muscle Fatigue"
+  },
+  {
+    "variants": [
+      "neck or back pain"
+    ],
+    "normalized": "Neck Or Back Pain"
+  },
+  {
+    "variants": [
+      "pain"
+    ],
+    "normalized": "Pain"
+  },
+  {
+    "variants": [
+      "painful bowel movements or urination"
+    ],
+    "normalized": "Painful Bowel Movements Or Urination"
+  },
+  {
+    "variants": [
+      "painful genital ulcers"
+    ],
+    "normalized": "Painful Genital Ulcers"
+  },
+  {
+    "variants": [
+      "painless"
+    ],
+    "normalized": "Painless"
+  },
+  {
+    "variants": [
+      "painless lump"
+    ],
+    "normalized": "Painless Lump"
+  },
+  {
+    "variants": [
+      "painless lump often in the parotid gland"
+    ],
+    "normalized": "Painless Lump Often In The Parotid Gland"
+  },
+  {
+    "variants": [
+      "parkinsonism (tremors, rigidity)"
+    ],
+    "normalized": "Parkinsonism"
+  },
+  {
+    "variants": [
+      "persistent sore throat"
+    ],
+    "normalized": "Persistent Sore Throat"
+  },
+  {
+    "variants": [
+      "photophobia"
+    ],
+    "normalized": "Photophobia"
+  },
+  {
+    "variants": [
+      "profuse night sweats"
+    ],
+    "normalized": "Profuse Night Sweats"
+  },
+  {
+    "variants": [
+      "projectile vomiting"
+    ],
+    "normalized": "Projectile Vomiting"
+  },
+  {
+    "variants": [
+      "raised"
+    ],
+    "normalized": "Raised"
+  },
+  {
+    "variants": [
+      "rash"
+    ],
+    "normalized": "Rash"
+  },
+  {
+    "variants": [
+      "red cracked skin"
+    ],
+    "normalized": "Red Cracked Skin"
+  },
+  {
+    "variants": [
+      "red inflamed skin"
+    ],
+    "normalized": "Red Inflamed Skin"
+  },
+  {
+    "variants": [
+      "redness along veins"
+    ],
+    "normalized": "Redness Along Veins"
+  },
+  {
+    "variants": [
+      "redness in the eye"
+    ],
+    "normalized": "Redness In The Eye"
+  },
+  {
+    "variants": [
+      "redness in the eyes"
+    ],
+    "normalized": "Redness In The Eyes"
+  },
+  {
+    "variants": [
+      "redness inside the ear",
+      "Redness in the ear"
+    ],
+    "normalized": "Redness in the ear"
+  },
+  {
+    "variants": [
+      "redness on face"
+    ],
+    "normalized": "Redness On Face"
+  },
+  {
+    "variants": [
+      "redness or warmth"
+    ],
+    "normalized": "Redness Or Warmth"
+  },
+  {
+    "variants": [
+      "regurgitation",
+      "regurgitation of acid",
+      "regurgitation of acid or food",
+      "regurgitation of food"
+    ],
+    "normalized": "Regurgitation"
+  },
+  {
+    "variants": [
+      "scaling"
+    ],
+    "normalized": "Scaling"
+  },
+  {
+    "variants": [
+      "scalp itching or tingling"
+    ],
+    "normalized": "Scalp Itching Or Tingling"
+  },
+  {
+    "variants": [
+      "sensitivity to light"
+    ],
+    "normalized": "Sensitivity To Light"
+  },
+  {
+    "variants": [
+      "severe abdominal or back pain"
+    ],
+    "normalized": "Severe Abdominal Or Back Pain"
+  },
+  {
+    "variants": [
+      "severe abdominal pain"
+    ],
+    "normalized": "Severe Abdominal Pain"
+  },
+  {
+    "variants": [
+      "severe developmental delays"
+    ],
+    "normalized": "Severe Developmental Delays"
+  },
+  {
+    "variants": [
+      "severe diarrhea"
+    ],
+    "normalized": "Severe Diarrhea"
+  },
+  {
+    "variants": [
+      "severe headaches",
+      "intense headache",
+      "unbearable headache",
+      "extreme headache",
+      "sharp headache",
+      "strong headache",
+      "serious headache"
+    ],
+    "normalized": "Severe Headache"
+  },
+  {
+    "variants": [
+      "severe heartburn"
+    ],
+    "normalized": "Severe Heartburn"
+  },
+  {
+    "variants": [
+      "severe pain when breathing or coughing",
+      "severe pain when coughing",
+      "painfull cough",
+      "pain while cough",
+      "pain while coughing",
+      "painfull coughing"
+    ],
+    "normalized": "Painfull Cough"
+  },
+  {
+    "variants":[
+        "severe pain when breathing",
+        "painfull breath",
+        "painfull breathing",
+        "pain while breathing",
+        "pain while breath"
+    ],
+    "normalized":"Painfull Breathing"
+  },
+  {
+    "variants": [
+      "skin redness"
+    ],
+    "normalized": "Skin Redness"
+  },
+  {
+    "variants": [
+      "small blisters or bumps"
+    ],
+    "normalized": "Small Blisters Or Bumps"
+  },
+  {
+    "variants": [
+      "sometimes blistering or infection"
+    ],
+    "normalized": "Sometimes Blistering Or Infection"
+  },
+  {
+    "variants": [
+      "sometimes difficulty swallowing or breathing"
+    ],
+    "normalized": "Sometimes Difficulty Swallowing Or Breathing"
+  },
+  {
+    "variants": [
+      "stiffness",
+      "Stiffness in the joint",
+      "stiffness and aches"
+    ],
+    "normalized": "Stiffness"
+  },
+  {
+    "variants": [
+      "sudden vision loss"
+    ],
+    "normalized": "Sudden Vision Loss"
+  },
+  {
+    "variants": [
+      "swelling",
+      "gum swelling",
+      "neck swelling",
+      "swelling and bruising",
+      "swelling in hands and feet",
+      "swelling around the tendon",
+      "swelling around the eyes",
+      "swelling in the legs",
+      "pain or swelling in the submandibular gland",
+      "swelling in the submandibular gland"
+    ],
+    "normalized": "Swelling"
+  },
+  {
+    "variants": [
+      "swelling in the affected area often in the salivary glands",
+      "salivary gland swelling",
+      "swelling in the gland",
+      "swelling in the salivary gland",
+      "Pain or swelling in the mouth especially near the salivary gland",
+      "enlarged salivary gland",
+      "painful salivary gland",
+      "salivary gland inflammation",
+      "tenderness in salivary gland",
+      "gland swelling in the mouth",
+      "swollen jaw near salivary gland",
+      "mouth gland swelling"
+    ],
+    "normalized": "Salivary Gland Swelling"
+  },
+  {
+    "variants": [
+      "swollen and bleeding gums"
+    ],
+    "normalized": "Swollen And Bleeding Gums"
+  },
+  {
+    "variants": [
+      "swollen lymph nodes around the ear"
+    ],
+    "normalized": "Swollen Lymph Nodes Around The Ear"
+  },
+  {
+    "variants": [
+      "swollen veins often in the legs"
+    ],
+    "normalized": "Swollen Veins Often In The Legs"
+  },
+  {
+    "variants": [
+      "tenderness"
+    ],
+    "normalized": "Tenderness"
+  },
+  {
+    "variants": [
+      "tightness"
+    ],
+    "normalized": "Tightness"
+  },
+  {
+    "variants": [
+      "tremor"
+    ],
+    "normalized": "Tremor"
+  },
+  {
+    "variants": [
+      "ulcer"
+    ],
+    "normalized": "Ulcer"
+  },
+  {
+    "variants": [
+      "urgency to have bowel movements"
+    ],
+    "normalized": "Urgency To Have Bowel Movements"
+  },
+  {
+    "variants": [
+      "urinary urgency or frequency"
+    ],
+    "normalized": "Urinary Urgency Or Frequency"
+  },
+  {
+    "variants": [
+      "vaginal dryness"
+    ],
+    "normalized": "Vaginal Dryness"
+  },
+  {
+    "variants": [
+      "vision loss in one eye"
+    ],
+    "normalized": "Vision Loss In One Eye"
+  },
+  {
+    "variants": [
+      "voice fatigue"
+    ],
+    "normalized": "Voice Fatigue"
+  },
+  {
+    "variants": [
+      "warmth"
+    ],
+    "normalized": "Warmth"
+  },
+  {
+    "variants": [
+      "weak grip strength"
+    ],
+    "normalized": "Weak Grip Strength"
+  },
+  {
+    "variants": [
+      "weakness",
+      "Weakness in the legs",
+      "Weakness in the forearm",
+      "Weakness in the arm",
+      "Instability or weakness in the joint"
+    ],
+    "normalized": "Weakness"
+  },
+  {
+    "variants": [
+      "weight gain or loss"
+    ],
+    "normalized": "Weight Gain Or Loss"
+  }
+]

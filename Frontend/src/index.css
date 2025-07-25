@@ -1,0 +1,55 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+
+
+
+
+
+
+@font-face {
+    font-family: 'Ankh Sanctuary';
+    src: url('./Fonts/AnkhSanctuary-PVK0B.ttf') format('opentype');
+    font-weight: normal;
+    font-style: normal;
+}
+@font-face {
+    font-family: 'Xspace';
+    src: url('./Fonts/Xspace.otf') format('opentype');
+    font-weight: normal;
+    font-style: normal;
+}
+@font-face {
+    font-family: 'Söhne Breit';
+    src: url('./Fonts/TestSöhneBreit-Halbfett.otf') format('opentype');
+    font-weight: normal;
+    font-style: normal;
+}
+@font-face {
+    font-family: 'Test Söhne Breit Fett';
+    src: url('./Fonts/TestSöhneBreit-Fett.otf') format('opentype');
+    font-weight: normal;
+    font-style: normal;
+}
+@font-face {
+    font-family: 'Test Söhne Breit Buch';
+    src: url('./Fonts/TestSöhneBreit-Buch.otf') format('opentype');
+    font-weight: normal;
+    font-style: normal;
+}
+.font-Ankh-Sanctuary {
+    font-family: 'Ankh Sanctuary', sans-serif;
+}
+.font-Xspace {
+    font-family: 'Xspace', sans-serif;
+}
+.font-SöhneBreit-Halbfett {
+    font-family: 'Söhne Breit', sans-serif;
+}
+.font-Test-Söhne-Breit-Fett {
+    font-family: 'Test Söhne Breit Fett', sans-serif;
+}
+.font-Test-Söhne-Breit-Buch {
+    font-family: 'Test Söhne Breit Buch', sans-serif;
+}
