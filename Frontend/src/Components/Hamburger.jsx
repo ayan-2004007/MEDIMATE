@@ -89,10 +89,6 @@ const Hamburger = ({ closeMenu }) => {
                                             <p>SHIVANSHU DAS</p>
                                         </div>
                                     </div>
-                                    <div className='flex items-center gap-3'>
-                                        <img src={debasis} alt="" className='w-12 rounded-full' />
-                                        <p>DEBASIS BHAUMIK</p>
-                                    </div>
                                 </div>
                             </div>
                         </div>

@@ -15,7 +15,7 @@ const About = () => {
                     </div>
                     <div className='flex flex-col items-center'>
                         <div className='w-14 xl:w-[75px] h-14 xl:h-[75px] font-Test-Söhne-Breit-Fett border-2 border-[#979797] rounded-full flex items-center justify-center xl:text-[21px]'>83%</div>
-                        <p className='font-SöhneBreit-Halbfett text-[13px] xl:text-[14px]'>ESTITAME ACCURACY</p>
+                        <p className='font-SöhneBreit-Halbfett text-[13px] xl:text-[14px]'>ESTIMATED ACCURACY</p>
                     </div>
                 </div>
             </div>
