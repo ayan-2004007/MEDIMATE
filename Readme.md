@@ -47,3 +47,50 @@ MEDIMATE is an AI-powered medical chatbot designed to analyze user-described sym
 ![architechture](./Data/Screenshots/ss3.png)
 
 
+## Intallation
+```
+git clone https://github.com/ayan-2004007/MEDIMATE.git
+cd MEDIMATE
+```
+```
+cd Frontend
+npm install
+```
+```
+cd..
+cd Backend
+npm install
+```
+```
+cd..
+cd llm
+pip install -r requirements.txt
+```
+## ⚠️**IMPORTANT**  
+You must configure all the `.env` files as given in `.env.example`.
+
+
+## Usage
+```
+cd llm
+.\nlp_env\Scripts\activate
+python app.py
+```
+```
+cd..
+cd Backend
+npm run start
+```
+```
+cd..
+cd Frontend
+npm run dev -- --host
+```
+
+## Developers Contact
+###  Ayan Chakraborty
+- Mail : ayanchakraborty2004@gmail.com
+- [portfolio](https://ayanhere.netlify.app)
+### Shivanshu Das
+- Mail : shivanshudas456@gmail.com
+
