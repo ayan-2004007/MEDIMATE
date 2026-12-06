@@ -24,13 +24,14 @@ Do not guess or mention unrelated diseases. Do not say "I don't have enough info
         const response = await axios.post(
             `${process.env.MIS_API_URL}`,
             {
-                model: "mistral-small",
+                model: "openai/gpt-oss-120b",
                 messages: [
                     { role: "system", content: "You are a helpful and empathetic medical assistant." },
                     { role: "user", content: llmPrompt }
                 ],
                 temperature: 0.1,
-                max_tokens: 200
+                max_tokens: 1024,
+                reasoning_effort: "low"
             },
             {
                 headers: {

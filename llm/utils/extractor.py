@@ -28,10 +28,11 @@ def extract_symptoms(user_prompt):
     ]
 
     payload = {
-        "model": "mistral-small",
+        "model": "openai/gpt-oss-120b",
         "messages": messages,
         "temperature": 0.2,
-        "max_tokens": 200
+        "max_tokens": 1024,
+        "reasoning_effort": "low"
     }
 
     response = requests.post(API_URL, headers=HEADERS, json=payload,timeout=8)

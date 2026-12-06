@@ -47,7 +47,8 @@ const Search = () => {
 
         typingIntervalRef.current = setInterval(() => {
             if (index < words.length) {
-                setDisplayedText(prev => prev + words[index] + ' ');
+                const word = words[index];
+                setDisplayedText(prev => prev + word + ' ');
                 index++;
             } else {
                 clearInterval(typingIntervalRef.current);
